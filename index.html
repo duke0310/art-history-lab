@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#20231f">
+<title>ART HISTORY LAB · 美术史学习档案馆</title>
+<style>
+:root{--ink:#242720;--muted:#77796f;--paper:#f4f1e9;--card:#fffdf8;--line:#ded9cc;--gold:#a9854b;--green:#34483d;--red:#8d5948;--shadow:0 12px 34px rgba(37,35,27,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;line-height:1.6}
+header{background:var(--ink);color:#f7f3e9;padding:30px 20px 24px;border-bottom:4px solid var(--gold)}
+.wrap{max-width:1120px;margin:auto}.eyebrow{font-size:11px;letter-spacing:.22em;color:#c8b58e;text-transform:uppercase}.brand{font-family:Georgia,serif;font-size:clamp(27px,6vw,43px);letter-spacing:.045em;margin:7px 0 0}.subtitle{color:#c9c7bd;font-size:13px;margin-top:4px}.topline{display:flex;justify-content:space-between;gap:12px;align-items:center}.edition{font:11px Georgia,serif;color:#d5c29b;border:1px solid #746b57;padding:6px 9px;white-space:nowrap}
+main{padding:22px 16px 60px}.intro{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-bottom:18px}.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow)}.panel h2,.section-title{font-family:Georgia,"Songti SC",serif;font-weight:500;margin:0 0 8px}.lead{font-size:14px;color:#5f6259;margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f0ece2;border-radius:8px;padding:11px 8px;text-align:center}.stat b{display:block;font:24px Georgia,serif;color:var(--green)}.stat span{font-size:11px;color:var(--muted)}
+nav{display:flex;gap:8px;overflow:auto;padding:4px 0 14px;scrollbar-width:none}nav button,.filter button{border:1px solid var(--line);background:#fbf9f3;color:#55584f;border-radius:30px;padding:9px 15px;font-size:13px;white-space:nowrap}nav button.active,.filter button.active{background:var(--green);border-color:var(--green);color:white}
+.toolbar{display:flex;gap:9px;margin:4px 0 14px}.search{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:11px 13px;background:#fffdf8;font-size:14px}.select{border:1px solid var(--line);border-radius:8px;padding:10px;background:#fffdf8;color:#555}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:18px 0 12px}.section-title{font-size:23px}.small{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;min-height:174px;display:flex;flex-direction:column;box-shadow:0 5px 18px rgba(37,35,27,.04)}.tag{font-size:10px;letter-spacing:.08em;color:var(--red);text-transform:uppercase}.item h3{font-family:Georgia,"Songti SC",serif;font-size:18px;font-weight:500;margin:7px 0 5px}.item p{font-size:13px;color:#62645b;margin:0 0 10px}.keywords{font-size:11px;color:#8a7959;margin-top:auto;padding-top:8px;border-top:1px solid #eee9df}.item button{align-self:flex-start;margin-top:10px;border:0;background:transparent;color:var(--green);padding:0;font-size:12px;text-decoration:underline}
+.feature{background:var(--green);color:#f7f3e9;border-radius:12px;padding:19px;margin-top:18px}.feature h3{font:21px Georgia,serif;margin:0 0 5px}.feature p{font-size:13px;color:#d9dfd7;margin:0 0 12px}.action{border:0;border-radius:7px;background:#d5c29b;color:#242720;padding:10px 14px;font-weight:600}
+.quizbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:var(--shadow)}.quiz-meta{font-size:11px;color:var(--gold);letter-spacing:.1em}.question{font:23px/1.45 Georgia,"Songti SC",serif;margin:14px 0}.answer{display:none;border-top:1px solid var(--line);padding-top:14px;margin-top:14px;font-size:14px}.answer.show{display:block}.quiz-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.secondary{border:1px solid var(--line);border-radius:7px;background:#fffdf8;padding:10px 13px;color:var(--ink)}
+.timeline{border-left:2px solid #c9b58e;margin:14px 0 0 8px;padding-left:20px}.timeitem{position:relative;padding:0 0 18px}.timeitem:before{content:"";position:absolute;left:-26px;top:7px;width:10px;height:10px;background:var(--gold);border:2px solid var(--paper);border-radius:50%}.timeitem b{font-family:Georgia,serif}.timeitem p{font-size:13px;color:var(--muted);margin:2px 0}
+footer{text-align:center;padding:25px 16px;color:#89877d;font-size:11px;border-top:1px solid var(--line)}
+.hidden{display:none!important}.notice{font-size:12px;color:#8b6e3c;background:#f3ead8;border-radius:8px;padding:10px 12px;margin-top:12px}
+@media(max-width:760px){.intro{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.item{min-height:190px}.toolbar{flex-direction:column}.select{width:100%}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.item{min-height:0}.topline{align-items:flex-start}.edition{font-size:9px}.panel{padding:15px}main{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="topline"><div><div class="eyebrow">A personal archive for art history</div><div class="brand">ART HISTORY LAB</div><div class="subtitle">美术史学习档案馆 · 中国美术史 / 西方美术史 / 艺术理论</div></div><div class="edition">FOUNDATION<br>EDITION · 01</div></div>
+</div></header>
+<main class="wrap">
+ <section class="intro">
+  <div class="panel"><div class="eyebrow" style="color:var(--gold)">WELCOME / 研究与记忆</div><h2>从作品进入历史，从问题理解艺术。</h2><p class="lead">一座为系统学习而建的数字档案馆。按专题阅读知识卡片，用随机抽背检验记忆，并逐步建立自己的艺术史知识网络。</p></div>
+  <div class="panel"><div class="stats"><div class="stat"><b id="countAll">0</b><span>知识卡片</span></div><div class="stat"><b id="countDone">0</b><span>已掌握</span></div><div class="stat"><b id="countFav">0</b><span>收藏条目</span></div></div><div class="small" style="margin-top:10px">学习记录保存在当前浏览器中。</div></div>
+ </section>
+ <nav id="tabs">
+  <button class="active" data-tab="all">总览</button><button data-tab="china">中国美术史</button><button data-tab="west">西方美术史</button><button data-tab="theory">艺术理论</button><button data-tab="timeline">时间脉络</button><button data-tab="quiz">随机抽背</button><button data-tab="saved">我的收藏</button>
+ </nav>
+ <section id="catalog">
+  <div class="toolbar"><input id="search" class="search" placeholder="搜索艺术家、作品、流派或关键词…"><select id="sort" class="select"><option value="default">默认排序</option><option value="title">按名称排序</option></select></div>
+  <div class="section-head"><div><div class="eyebrow" style="color:var(--gold)">COLLECTION / 知识库</div><h2 class="section-title" id="listTitle">精选知识条目</h2></div><div class="small" id="resultCount"></div></div>
+  <div class="grid" id="cards"></div>
+ </section>
+ <section id="timeline" class="hidden"><div class="eyebrow" style="color:var(--gold)">CHRONOLOGY / 历史坐标</div><h2 class="section-title">艺术史时间脉络</h2><p class="small">时间轴用于建立大致先后关系；不同地区的艺术发展并非完全同步。</p><div class="panel timeline" id="timelineList"></div></section>
+ <section id="quiz" class="hidden"><div class="eyebrow" style="color:var(--gold)">RECALL / 主动提取</div><h2 class="section-title">随机抽背</h2><p class="small">先尝试独立回忆，再揭晓参考要点。自评“已掌握”的条目会计入学习进度。</p><div class="quizbox"><div class="quiz-meta" id="quizMeta">ART HISTORY · REVIEW</div><div class="question" id="question">准备好开始了吗？</div><div class="answer" id="answer"></div><div class="quiz-actions"><button class="action" id="reveal">揭晓参考答案</button><button class="secondary" id="master">标记为已掌握</button><button class="secondary" id="next">换一道题</button></div></div></section>
+ <section id="detail" class="hidden"><button class="secondary" id="back">← 返回知识库</button><div class="panel" style="margin-top:12px"><div class="tag" id="detailTag"></div><h2 class="section-title" id="detailTitle"></h2><p id="detailSummary"></p><h3 style="font:17px Georgia,serif">核心要点</h3><ul id="detailPoints"></ul><div class="keywords" id="detailKeywords"></div><button class="action" id="detailSave" style="margin-top:15px">☆ 收藏条目</button></div></section>
+ <div class="feature"><h3>学习建议 / A METHOD OF STUDY</h3><p>第一遍建立时代与流派框架，第二遍记忆代表艺术家和作品，第三遍用比较、因果和影响关系组织论述。知识卡片是学习入口，不是完整教材。</p><button class="action" onclick="switchTab('quiz')">开始随机抽背 →</button></div>
+ <div class="notice">版本说明：当前为基础知识框架，条目为学习提纲。正式考试请结合指定教材、课程讲义及可靠图录核对细节；后续可以继续扩充作品图片、真题和详细释义。</div>
+</main>
+<footer>ART HISTORY LAB · PERSONAL STUDY ARCHIVE<br>Built for curious minds. Keep looking, keep asking.</footer>
+<script>
+const DATA = [
+{ id:"c1",cat:"china",period:"魏晋南北朝",title:"顾恺之与“传神写照”",summary:"顾恺之强调人物画应通过形象刻画表现人物内在精神，提出“传神写照”及“以形写神”等重要观念。",points:["重视眼神在人物精神表现中的作用。","强调形体刻画与内在神韵之间的联系。","代表作品传为《女史箴图》《洛神赋图》《列女仁智图》，现存作品多为后世摹本。"],keywords:"顾恺之｜传神写照｜以形写神｜人物画"},
+{ id:"c2",cat:"china",period:"魏晋南北朝",title:"谢赫《古画品录》六法",summary:"谢赫提出的绘画品评标准，是中国古代绘画理论的重要纲领。",points:["气韵生动：作品整体生命感与精神气象。","骨法用笔：用笔及形象结构的表现。","应物象形：依据对象塑造形象。","随类赋彩：依对象类别设色。","经营位置：构图与空间组织。","传移模写：临摹与传统传承。"],keywords:"谢赫｜六法｜气韵生动｜绘画品评"},
+{ id:"c3",cat:"china",period:"隋唐",title:"阎立本与唐代人物画",summary:"阎立本是初唐重要人物画家，擅长表现帝王、功臣及历史人物。",points:["代表作有《步辇图》《历代帝王图》。","人物刻画重视身份、性格与仪态。","体现初唐绘画的政治叙事功能与人物表现能力。"],keywords:"阎立本｜步辇图｜初唐｜人物画"},
+{ id:"c4",cat:"china",period:"隋唐",title:"吴道子与“吴带当风”",summary:"吴道子被誉为画圣，其人物衣纹线条富有运动感和节奏感。",points:["线描具有流畅、劲健、富于变化的特点。","“吴带当风”概括其衣纹表现的动态效果。","推动宗教人物画及线描表现的发展。"],keywords:"吴道子｜吴带当风｜画圣｜线描"},
+{ id:"c5",cat:"china",period:"五代",title:"荆浩《笔法记》",summary:"荆浩系统讨论山水画创作原则，提出“六要”，强调自然观察与笔墨表现。",points:["六要：气、韵、思、景、笔、墨。","提出“图真”观念，强调对自然真实的把握。","区分“似”与“真”，重视形似之外的内在真实。"],keywords:"荆浩｜笔法记｜六要｜图真"},
+{ id:"c6",cat:"china",period:"五代",title:"荆浩、关仝与北方山水",summary:"北方山水画常表现雄伟山体、全景式构图和厚重空间。",points:["荆浩、关仝是五代北方山水画的重要代表。","常以高远、深远等空间组织表现山川气势。","笔墨趋于雄健、浑厚，重视山石结构。"],keywords:"荆浩｜关仝｜北方山水｜全景构图"},
+{ id:"c7",cat:"china",period:"五代",title:"董源、巨然与江南山水",summary:"董源、巨然的山水画风表现江南湿润平远的自然景观。",points:["多表现江南丘陵、洲渚、烟岚等景象。","披麻皴等笔墨语言体现土质山体与湿润气候。","对后世文人山水画发展影响深远。"],keywords:"董源｜巨然｜江南山水｜披麻皴"},
+{ id:"c8",cat:"china",period:"北宋",title:"范宽《溪山行旅图》",summary:"北宋巨碑式山水画代表，以高大主峰和细密人物、驮队形成尺度对照。",points:["构图突出主峰，形成雄伟、崇高的视觉感受。","雨点皴表现山石坚实厚重的质感。","体现北宋山水画对自然秩序与宇宙气象的表现。"],keywords:"范宽｜溪山行旅图｜雨点皴｜北宋"},
+{ id:"c9",cat:"china",period:"北宋",title:"郭熙《林泉高致》与三远",summary:"郭熙提出山水画“三远”法，拓展了山水空间表现。",points:["高远：自山下仰山巅。","深远：自山前窥山后。","平远：自近山望远山。","《林泉高致》强调山水画与自然观察、游观体验的关系。"],keywords:"郭熙｜林泉高致｜三远｜山水空间"},
+{ id:"c10",cat:"china",period:"北宋",title:"宋徽宗与《宣和画谱》",summary:"北宋宫廷绘画制度与画学发展密切相关，《宣和画谱》是重要绘画著录文献。",points:["《宣和画谱》按门类著录宫廷收藏绘画。","反映北宋宫廷收藏、鉴赏与绘画分类观念。","讨论时应区分作品创作、收藏活动与文献编纂。"],keywords:"宋徽宗｜宣和画谱｜宫廷绘画｜著录"},
+{ id:"c11",cat:"china",period:"元代",title:"元四家与文人山水",summary:"黄公望、吴镇、倪瓒、王蒙通常合称元四家，体现元代文人画的重要面貌。",points:["黄公望：以《富春山居图》著称，笔墨苍润。","吴镇：常表现渔隐题材，笔墨沉厚。","倪瓒：疏简、清逸，常见一河两岸式构图。","王蒙：层峦密林，笔墨繁密。"],keywords:"元四家｜黄公望｜吴镇｜倪瓒｜王蒙"},
+{ id:"c12",cat:"china",period:"明清",title:"董其昌与南北宗论",summary:"董其昌以禅宗南北宗譬喻山水画风格谱系，强调文人画传统。",points:["南宗强调文人笔墨、逸笔草草等审美理想。","北宗常与院体、工致画风相联系。","南北宗论是历史建构与价值判断，不宜简单视为客观画派分类。"],keywords:"董其昌｜南北宗论｜文人画｜画史观"},
+{ id:"w1",cat:"west",period:"文艺复兴",title:"达·芬奇与盛期文艺复兴",summary:"达·芬奇将科学观察、解剖研究、透视知识与绘画实践结合。",points:["代表作：《最后的晚餐》《蒙娜丽莎》。","运用晕涂法营造柔和过渡与空间感。","体现人文主义、理性研究与艺术科学化倾向。"],keywords:"达·芬奇｜晕涂法｜人文主义｜盛期文艺复兴"},
+{ id:"w2",cat:"west",period:"文艺复兴",title:"米开朗基罗的艺术",summary:"米开朗基罗兼具雕塑家、画家和建筑师身份，作品强调人体力量与崇高感。",points:["代表作：《大卫》《哀悼基督》《创世纪》天顶画。","人体结构具有强烈体积感和张力。","体现人的尊严、意志与英雄性。"],keywords:"米开朗基罗｜大卫｜创世纪｜人体表现"},
+{ id:"w3",cat:"west",period:"巴洛克",title:"卡拉瓦乔与巴洛克绘画",summary:"卡拉瓦乔以强烈明暗对照和现实主义人物塑造影响巴洛克绘画。",points:["使用强烈明暗对照法，突出戏剧性光线。","人物常取自现实生活，具有鲜明身体感。","代表作：《圣马太蒙召》。"],keywords:"卡拉瓦乔｜明暗对照法｜巴洛克｜戏剧性"},
+{ id:"w4",cat:"west",period:"新古典主义",title:"大卫《马拉之死》",summary:"雅克-路易·大卫是新古典主义重要代表，艺术与法国革命政治文化密切相关。",points:["构图简洁、轮廓清晰，具有古典雕塑般的庄严感。","以历史题材表达公共道德与政治理想。","《马拉之死》将革命人物塑造成具有纪念碑意味的形象。"],keywords:"大卫｜马拉之死｜新古典主义｜革命艺术"},
+{ id:"w5",cat:"west",period:"浪漫主义",title:"德拉克洛瓦与浪漫主义",summary:"德拉克洛瓦强调情感、想象、色彩表现和富于动势的构图。",points:["代表作：《自由引导人民》《希阿岛的屠杀》。","重视色彩关系、动态构图与戏剧性情境。","与安格尔的古典主义倾向形成重要艺术论争。"],keywords:"德拉克洛瓦｜自由引导人民｜浪漫主义｜色彩"},
+{ id:"w6",cat:"west",period:"现实主义",title:"库尔贝与现实主义",summary:"库尔贝主张描绘现实生活，反对理想化和学院趣味对题材的限制。",points:["代表作：《画室》《奥尔南的葬礼》。","关注普通人的生活与社会现实。","现实主义改变了历史画、风俗画的题材等级观念。"],keywords:"库尔贝｜现实主义｜社会生活｜反学院"},
+{ id:"w7",cat:"west",period:"印象主义",title:"莫奈与印象主义",summary:"印象主义关注瞬间光色变化，以户外写生和可见笔触探索视觉经验。",points:["代表作：《印象·日出》《睡莲》系列。","强调光线、色彩和大气变化。","笔触相对松动，弱化传统学院派的平滑塑造。"],keywords:"莫奈｜印象·日出｜光色｜户外写生"},
+{ id:"w8",cat:"west",period:"后印象主义",title:"塞尚与现代绘画",summary:"塞尚通过结构化色彩和形体组织探索绘画的内在秩序，对立体主义产生重要影响。",points:["强调自然形体可由圆柱体、球体、圆锥体等基本形体理解。","以色彩关系塑造体积和空间。","其结构性探索成为现代绘画的重要起点之一。"],keywords:"塞尚｜结构｜几何形体｜后印象主义"},
+{ id:"w9",cat:"west",period:"野兽主义",title:"马蒂斯与野兽主义",summary:"野兽主义以高纯度色彩、简化造型和主观色彩表达突破自然主义再现。",points:["色彩不再完全服从对象固有色。","通过色彩对比、平面化和概括造型形成表现力。","马蒂斯强调艺术应带来平衡、纯粹与安宁的体验。"],keywords:"马蒂斯｜野兽主义｜主观色彩｜平面化"},
+{ id:"w10",cat:"west",period:"立体主义",title:"毕加索、勃拉克与立体主义",summary:"立体主义打破单一固定视点，通过几何化分解与重组探索对象和空间。",points:["早期立体主义：形体概括与几何化。","分析立体主义：多视点、碎片化结构与有限色彩。","综合立体主义：拼贴材料进入画面，转向组合与建构。"],keywords:"毕加索｜勃拉克｜多视点｜拼贴"},
+{ id:"w11",cat:"west",period:"达达主义",title:"杜尚与现成品艺术",summary:"杜尚通过现成品挑战艺术品定义、作者身份和艺术制度。",points:["《泉》将日常工业制品置于艺术制度语境中。","重点不在传统手工技巧，而在选择、命名与观念转换。","推动观念艺术及对艺术体制的反思。"],keywords:"杜尚｜泉｜现成品｜艺术体制"},
+{ id:"w12",cat:"west",period:"超现实主义",title:"达利与超现实主义",summary:"超现实主义受精神分析及自动主义等观念影响，探索梦境、潜意识与非理性经验。",points:["达利以精细写实技法表现梦境般的不合理组合。","代表作：《记忆的永恒》。","超现实主义并非单一风格，而是多种创作方法与思想实践。"],keywords:"达利｜记忆的永恒｜梦境｜潜意识"},
+{ id:"t1",cat:"theory",period:"形式本体论",title:"克莱夫·贝尔：有意味的形式",summary:"贝尔认为艺术的本质在于能够激发审美情感的形式关系。",points:["线条、色彩、形体等构成有意味的形式。","艺术价值不依赖对现实对象的逼真再现。","局限：容易忽视艺术的社会历史语境与具体内容。"],keywords:"贝尔｜有意味的形式｜形式本体论｜审美情感"},
+{ id:"t2",cat:"theory",period:"表现论",title:"克罗齐：直觉即表现",summary:"克罗齐将艺术理解为直觉活动，认为直觉与表现不可分割。",points:["艺术不是概念知识或道德说教，而是直觉表现。","艺术创造是心灵将感受组织为形象的活动。","直觉即表现，表现即直觉。"],keywords:"克罗齐｜直觉｜表现｜表现论"},
+{ id:"t3",cat:"theory",period:"符号论",title:"苏珊·朗格：艺术是情感的符号形式",summary:"朗格认为艺术创造的是表现人类情感生命形式的符号，而非日常语言式的指称符号。",points:["艺术是人类情感的符号形式。","艺术符号具有呈现性，不等同于语言的推论性符号。","音乐、绘画等艺术呈现情感的动态形式。"],keywords:"朗格｜符号形式｜情感｜呈现性"},
+{ id:"t4",cat:"theory",period:"艺术社会学",title:"阿多诺：艺术的自主性与社会性",summary:"阿多诺强调现代艺术既具有相对自主性，又深刻地具有社会历史性质。",points:["艺术自主性使作品能够与现实保持批判距离。","艺术形式本身沉淀社会矛盾。","艺术的否定性和非同一性抵抗现存秩序的同质化。"],keywords:"阿多诺｜自主性｜否定性｜非同一性"},
+{ id:"t5",cat:"theory",period:"马克思主义美学",title:"卢卡奇：现实主义与总体性",summary:"卢卡奇重视艺术对社会现实本质和历史总体性的典型化表现。",points:["典型人物与典型环境体现个别和一般的统一。","艺术应揭示社会关系及其发展趋势。","强调现实主义的认识价值与审美价值。"],keywords:"卢卡奇｜现实主义｜典型｜总体性"},
+{ id:"t6",cat:"theory",period:"艺术史方法",title:"贡布里希：图式与修正",summary:"贡布里希反对把艺术史理解为被动复制自然，强调艺术家在既有图式基础上不断修正。",points:["艺术家并非先看后画，而是在传统图式中观察和表现。","创作包含试探、比较、修正的过程。","艺术再现受到文化传统、视觉习惯和问题意识影响。"],keywords:"贡布里希｜图式与修正｜再现｜艺术史"},
+{ id:"t7",cat:"艺术制度论",period:"制度论",title:"乔治·迪基：艺术制度论",summary:"迪基从艺术界制度框架解释艺术品身份，关注艺术品如何获得被欣赏的资格。",points:["艺术品身份与艺术界的制度性实践相关。","艺术界包括艺术家、作品、公众、艺术机构及相关角色。","争议：制度论可能低估作品自身的审美特征与制度权力问题。"],keywords:"迪基｜艺术制度论｜艺术界｜艺术品身份"},
+{ id:"t8",cat:"理论延伸",period:"艺术与社会",title:"约瑟夫·博伊斯：人人都是艺术家",summary:"博伊斯以社会雕塑观念扩展艺术边界，强调创造力能够参与社会结构的塑造。",points:["艺术不局限于传统物质作品。","社会雕塑将创造性活动扩展到社会生活。","“人人都是艺术家”强调人的创造潜能，不等于人人都具备职业艺术家的技能。"],keywords:"博伊斯｜社会雕塑｜人人都是艺术家｜扩展艺术"}
+];
+const labels={china:"中国美术史",west:"西方美术史",theory:"艺术理论"};
+let currentTab="all", currentItem=null, currentQuiz=null;
+const mastered=new Set(JSON.parse(localStorage.getItem("ahl_mastered")||"[]"));
+const saved=new Set(JSON.parse(localStorage.getItem("ahl_saved")||"[]"));
+const $=id=>document.getElementById(id);
+function persist(){localStorage.setItem("ahl_mastered",JSON.stringify([...mastered]));localStorage.setItem("ahl_saved",JSON.stringify([...saved]));updateStats()}
+function updateStats(){$("countAll").textContent=DATA.length;$("countDone").textContent=mastered.size;$("countFav").textContent=saved.size}
+function switchTab(tab){
+ currentTab=tab; $("catalog").classList.toggle("hidden",!["all","china","west","theory","saved"].includes(tab));
+ $("timeline").classList.toggle("hidden",tab!=="timeline");$("quiz").classList.toggle("hidden",tab!=="quiz");$("detail").classList.add("hidden");
+ document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));
+ const titles={all:"精选知识条目",china:"中国美术史",west:"西方美术史",theory:"艺术理论",saved:"我的收藏"};
+ $("listTitle").textContent=titles[tab]||"精选知识条目";
+ if(tab==="quiz")newQuestion(); if(tab==="timeline")renderTimeline(); renderCards();
+}
+function renderCards(){
+ const q=$("search").value.trim().toLowerCase();let arr=DATA.filter(x=>(currentTab==="all"||currentTab==="saved"||x.cat===currentTab)&&(currentTab!=="saved"||saved.has(x.id)));
+ arr=arr.filter(x=>(x.title+x.summary+x.period+x.keywords+x.points.join(" ")).toLowerCase().includes(q));
+ if($("sort").value==="title")arr.sort((a,b)=>a.title.localeCompare(b.title,"zh"));
+ $("resultCount").textContent=arr.length+" 条记录";
+ $("cards").innerHTML=arr.map(x=>`<article class="item"><div class="tag">${labels[x.cat]} · ${x.period}</div><h3>${x.title}</h3><p>${x.summary}</p><div class="keywords">${x.keywords}</div><button onclick="openDetail('${x.id}')">阅读条目 →</button></article>`).join("")||'<div class="panel">没有找到相关条目。试试其他关键词。</div>';
+}
+function openDetail(id){
+ currentItem=DATA.find(x=>x.id===id);$("catalog").classList.add("hidden");$("timeline").classList.add("hidden");$("quiz").classList.add("hidden");$("detail").classList.remove("hidden");
+ $("detailTag").textContent=labels[currentItem.cat]+" / "+currentItem.period;$("detailTitle").textContent=currentItem.title;$("detailSummary").textContent=currentItem.summary;
+ $("detailPoints").innerHTML=currentItem.points.map(p=>"<li>"+p+"</li>").join("");$("detailKeywords").textContent="关键词："+currentItem.keywords;
+ $("detailSave").textContent=saved.has(id)?"★ 已收藏":"☆ 收藏条目";
+}
+$("back").onclick=()=>switchTab(currentTab);
+$("detailSave").onclick=()=>{if(saved.has(currentItem.id))saved.delete(currentItem.id);else saved.add(currentItem.id);persist();$("detailSave").textContent=saved.has(currentItem.id)?"★ 已收藏":"☆ 收藏条目"};
+function newQuestion(){
+ const pool=DATA;currentQuiz=pool[Math.floor(Math.random()*pool.length)];
+ $("quizMeta").textContent=labels[currentQuiz.cat]+" · "+currentQuiz.period;
+ $("question").textContent=currentQuiz.title+"：请说出它的核心观点、艺术特点或历史意义。";
+ $("answer").classList.remove("show");$("answer").innerHTML="<b>参考要点</b><ul>"+currentQuiz.points.map(p=>"<li>"+p+"</li>").join("")+"</ul><p><b>关键词：</b>"+currentQuiz.keywords+"</p>";
+ $("master").textContent=mastered.has(currentQuiz.id)?"✓ 已掌握":"标记为已掌握";
+}
+$("reveal").onclick=()=>$("answer").classList.toggle("show");
+$("next").onclick=newQuestion;
+$("master").onclick=()=>{if(!currentQuiz)return;if(mastered.has(currentQuiz.id))mastered.delete(currentQuiz.id);else mastered.add(currentQuiz.id);persist();$("master").textContent=mastered.has(currentQuiz.id)?"✓ 已掌握":"标记为已掌握"};
+function renderTimeline(){
+ const items=[
+ ["先秦至汉代","礼制美术、画像石画像砖、帛画与早期绘画理论。"],
+ ["魏晋南北朝","佛教艺术发展；人物画成熟；顾恺之、谢赫与绘画品评。"],
+ ["隋唐","国家气象与多元文化；人物画、山水画、佛教壁画繁荣。"],
+ ["五代至两宋","山水画高峰；荆浩、关仝、董源、巨然；北宋全景山水与南宋院体。"],
+ ["元代","文人画兴盛；元四家与笔墨主体性。"],
+ ["明清","吴门画派、董其昌南北宗论、清初四王与四僧等多种面貌。"],
+ ["文艺复兴","人文主义、透视法、解剖学与古典传统复兴。"],
+ ["17—18世纪","巴洛克、洛可可与新古典主义等风格演变。"],
+ ["19世纪","浪漫主义、现实主义、印象主义及后印象主义。"],
+ ["20世纪初","野兽主义、立体主义、表现主义、未来主义、达达与超现实主义。"],
+ ["20世纪中后期至今","抽象表现主义、波普艺术、观念艺术及多元当代艺术实践。"]
+ ];
+ $("timelineList").innerHTML=items.map(i=>`<div class="timeitem"><b>${i[0]}</b><p>${i[1]}</p></div>`).join("");
+}
+document.querySelectorAll("#tabs button").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
+$("search").addEventListener("input",renderCards);$("sort").addEventListener("change",renderCards);
+updateStats();renderCards();renderTimeline();
+</script>
+</body></html>
